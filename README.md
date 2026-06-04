@@ -460,12 +460,4 @@ This is a hyperplane. Even though the output is non-linear (sigmoid), the **boun
 
 **Implication**: Logistic Regression cannot learn non-linear decision boundaries without **feature engineering** (polynomial features, interaction terms) or using kernel methods.
 
----
 
-## License
-
-MIT License — Free to use for educational and research purposes.
-
----
-
-*Generated as part of a comprehensive Binary Classification project using Scikit-learn.*
